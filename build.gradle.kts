@@ -27,7 +27,7 @@ val confluentVersion = "8.1.0"
 val logstashLogbackEncoderVersion = "9.0"
 val tokenSupportVersion = "7.0.1"
 val retryVersion = "2.0.13"
-val openhtmltopdfVersion = "1.0.10"
+val openhtmltopdfVersion = "1.2.4"
 val handlebarsVersion = "4.5.5"
 val awailitilityKotlinVersion = "4.3.0"
 val assertkJvmVersion = "0.28.1"
@@ -141,8 +141,8 @@ dependencies {
     implementation("org.apache.avro:avro:1.12.2")
     testImplementation("org.springframework.kafka:spring-kafka-test")
     // PDF
-    implementation("com.openhtmltopdf:openhtmltopdf-pdfbox:$openhtmltopdfVersion")
-    implementation("com.openhtmltopdf:openhtmltopdf-slf4j:$openhtmltopdfVersion")
+    implementation("io.github.openhtmltopdf:openhtmltopdf-pdfbox:$openhtmltopdfVersion")
+    implementation("io.github.openhtmltopdf:openhtmltopdf-slf4j:$openhtmltopdfVersion")
     implementation("com.github.jknack:handlebars:$handlebarsVersion")
 
     // Diverse
